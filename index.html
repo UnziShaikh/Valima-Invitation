@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -28,9 +29,7 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
     font-family: 'Cormorant Garamond', serif;
@@ -178,7 +177,7 @@ body {
 
 .hero-date {
     margin-top: 22px;
-    color:#f5f0df;
+    color: #f5f0df;
     font-size: 20px;
     letter-spacing: 3px;
 }
@@ -235,9 +234,7 @@ body {
 
 /* GENERAL SECTIONS */
 
-.section {
-    padding: 95px 22px;
-}
+.section { padding: 95px 22px; }
 
 .section-heading {
     text-align: center;
@@ -301,7 +298,7 @@ body {
 .invitation-card::after {
     content: "❦";
     position: absolute;
-    color: var(rgb(135, 214, 135));
+    color: var(--sage);
     font-size: 38px;
 }
 
@@ -326,7 +323,7 @@ body {
 
 .invitation-flower {
     font-size: 42px;
-    color: var(green);
+    color: var(--sage);
     margin-bottom: 15px;
 }
 
@@ -344,7 +341,7 @@ body {
     justify-content: center;
     gap: 15px;
     margin: 20px 0 25px;
-    color: var(green);
+    color: var(--sage);
 }
 
 .invitation-divider::before,
@@ -361,7 +358,7 @@ body {
     margin: 0 auto;
     font-size: 21px;
     line-height: 1.8;
-    color: var(--red);
+    color: var(--text);
 }
 
 .couple-names {
@@ -381,7 +378,7 @@ body {
 .couple-names i {
     font-family: 'Cormorant Garamond', serif;
     font-size: 27px;
-    color: green;
+    color: var(--sage);
     margin: 5px 0;
 }
 
@@ -408,7 +405,7 @@ body {
     font-size: 16px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: green;
+    color: var(--sage);
     margin-bottom: 12px;
 }
 
@@ -425,7 +422,7 @@ body {
     justify-content: center;
     gap: 15px;
     margin-top: 35px;
-    color: green;
+    color: var(--sage);
     font-size: 17px;
     letter-spacing: 2px;
 }
@@ -443,19 +440,12 @@ body {
 /* EVENT DETAILS */
 
 .details-section {
-    background:
-        radial-gradient( transparent 50%),
-        linear-gradient(135deg, #344a3b, #536b58, #344a3b);
+    background: linear-gradient(135deg, #344a3b, #536b58, #344a3b);
     color: rgb(221, 248, 208);
 }
 
-.details-section .section-heading h2 {
-    color: #f4f0e3;
-}
-
-.details-section .small-title {
-    color: var(--champagne);
-}
+.details-section .section-heading h2 { color: #f4f0e3; }
+.details-section .small-title { color: var(--champagne); }
 
 .details-grid {
     max-width: 1050px;
@@ -566,6 +556,20 @@ body {
     font-size: 14px;
 }
 
+/* DEVELOPER LINK */
+
+.copyright a {
+    color: var(--champagne);
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.copyright a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
 /* ANIMATIONS */
 
 .reveal {
@@ -598,17 +602,13 @@ body {
         padding: 55px 18px;
     }
 
-    .hero-border {
-        inset: 12px;
-    }
+    .hero-border { inset: 12px; }
 
     .hero h1 {
         font-size: clamp(46px, 10vw, 68px);
     }
 
-    .bismillah {
-        font-size: 25px;
-    }
+    .bismillah { font-size: 25px; }
 
     .eyebrow {
         letter-spacing: 3px;
@@ -635,9 +635,7 @@ body {
         padding: 12px 5px;
     }
 
-    .hero-countdown-item span {
-        font-size: 24px;
-    }
+    .hero-countdown-item span { font-size: 24px; }
 
     .hero-countdown-item small {
         font-size: 9px;
@@ -649,13 +647,9 @@ body {
         letter-spacing: 2px;
     }
 
-    .section {
-        padding: 70px 18px;
-    }
+    .section { padding: 70px 18px; }
 
-    .invitation-card {
-        padding: 55px 23px;
-    }
+    .invitation-card { padding: 55px 23px; }
 
     .invitation-card::before {
         top: 12px;
@@ -674,9 +668,7 @@ body {
         font-size: 10px;
     }
 
-    .invitation-message {
-        font-size: 19px;
-    }
+    .invitation-message { font-size: 19px; }
 
     .couple-names span {
         font-size: clamp(40px, 9vw, 52px);
@@ -692,9 +684,7 @@ body {
         letter-spacing: 1px;
     }
 
-    .invitation-date i {
-        padding: 0 10px;
-    }
+    .invitation-date i { padding: 0 10px; }
 
     .details-grid {
         grid-template-columns: 1fr;
@@ -889,7 +879,7 @@ body {
 
     <div class="contact-details">
         <h2>For RSVP & Queries</h2>
-        <P>Mirza Ghayas Baig : 0331-2415323</P>
+        <p>Mirza Ghayas Baig : 0331-2415323</p>
         <p>Mirza Waqas Baig: 0333-2011409</p>
     </div>
 
@@ -897,8 +887,12 @@ body {
     <p>11 January 2027</p>
 
     <p class="copyright">
-        Developed by @webzy137.
-        
+        Developed by
+        <a href="https://www.instagram.com/webzy137?gwpx=MWFnbDAzeHVkYTYyYw=="
+           target="_blank"
+           rel="noopener noreferrer">
+            @webzy137
+        </a>
     </p>
 
 </footer>
@@ -978,4 +972,4 @@ if ("IntersectionObserver" in window) {
 </script>
 
 </body>
-</html>    
+</html>
